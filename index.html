@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Agenda de Contatos</title>
+    <link rel="stylesheet" href="Style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Agenda de Contatos</h1>
+
+        <!-- Filtro -->
+        <input type="text" id="filtro" placeholder="Filtrar por nome...">
+
+        <!-- Formulário -->
+        <div class="formulario">
+            <input type="text" id="nome" placeholder="Nome">
+            <input type="email" id="email" placeholder="E-mail">
+            <input type="text" id="telefone" placeholder="Telefone">
+            <button onclick="adicionarContato()">Salvar</button>
+        </div>
+
+        <!-- Total -->
+        <p>Total de contatos: <span id="total">0</span></p>
+
+        <!-- Tabela -->
+        <table>
+            <thead>
+                <tr>
+                    <th>Nome</th>
+                    <th>Email</th>
+                    <th>Telefone</th>
+                    <th>Ações</th>
+                </tr>
+            </thead>
+            <tbody id="tabelaContatos"></tbody>
+        </table>
+    </div>
+
+    <script src="Java.js"></script>
+</body>
+</html>
